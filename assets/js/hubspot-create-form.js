@@ -82,7 +82,7 @@ document.addEventListener("DOMContentLoaded", function() {
         
         if(document.querySelector("#training-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "de82606b-106f-4a0f-a086-6162fbcd54ca",
                 formInstanceId: '1',
@@ -1074,7 +1074,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }         
         if(document.querySelector("#training-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "de82606b-106f-4a0f-a086-6162fbcd54ca",
                 target: "#training-form",
@@ -1161,7 +1161,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }         
         if(document.querySelector("#training-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "de82606b-106f-4a0f-a086-6162fbcd54ca",
                 target: "#training-form",
