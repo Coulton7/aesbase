@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", function() {
         
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 formInstanceId: '1',
@@ -320,7 +320,7 @@ document.addEventListener("DOMContentLoaded", function() {
         
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 target: "#location-form",
@@ -467,7 +467,7 @@ document.addEventListener("DOMContentLoaded", function() {
         
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 target: "#location-form",
@@ -574,7 +574,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }        
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 target: "#location-form",
@@ -676,7 +676,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }        
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 target: "#location-form",
@@ -778,7 +778,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }         
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 target: "#location-form",
@@ -880,7 +880,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }         
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 target: "#location-form",
@@ -982,7 +982,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }         
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 target: "#location-form",
@@ -1401,7 +1401,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }         
         if(document.querySelector("#location-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "d0bf7089-7cad-47c2-8199-b516edecdddc",
                 target: "#location-form",
