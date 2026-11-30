@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function() {
     if(filterLang == 'en'){
         if(document.querySelector("#contact-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "a014d83c-8942-4076-8c95-bc6c47ff38c4",
                 formInstanceId: '1',
@@ -1348,7 +1348,7 @@ document.addEventListener("DOMContentLoaded", function() {
     } else if(filterLang == ''){ 
         if(document.querySelector("#contact-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
                 formId: "a014d83c-8942-4076-8c95-bc6c47ff38c4",
                 target: "#contact-form",
