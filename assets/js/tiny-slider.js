@@ -138,7 +138,7 @@ document.addEventListener("DOMContentLoaded", function() {
     if (document.querySelectorAll('.gallery-slider').length > 0){
         var gallery_slider = tns({
             container: ".gallery-slider",
-            mode: gallery,
+            mode: "gallery",
             speed: 300,
             loop: false,
             nav: false,
