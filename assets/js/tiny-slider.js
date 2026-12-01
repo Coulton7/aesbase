@@ -139,7 +139,7 @@ document.addEventListener("DOMContentLoaded", function() {
         var gallery_slider = tns({
             container: ".gallery-slider",
             mode: "gallery",
-            speed: 300,
+            speed: 800,
             loop: false,
             nav: false,
             controls: false,
