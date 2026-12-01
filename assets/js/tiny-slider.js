@@ -134,6 +134,21 @@ document.addEventListener("DOMContentLoaded", function() {
             },
         })
     }
+
+    if (document.querySelectorAll('.gallery-slider').length > 0){
+        var gallery_slider = tns({
+            container: ".gallery-slider",
+            mode: gallery,
+            speed: 300,
+            loop: false,
+            nav: false,
+            controls: false,
+            autoplay: true,
+            autoplayButton: false,
+            autoplayButtonOutput: false,
+            autoplayTimeout: 7000
+        })
+    }
     
     if (document.querySelectorAll('.focus-slider').length > 0){
         var focus_slider = tns({
