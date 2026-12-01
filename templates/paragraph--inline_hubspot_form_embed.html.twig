@@ -1,0 +1,8 @@
+<section{{ attributes.addClass('paragraph', 'paragraph--hubspot-form-embed') }}>
+  <div class="container">
+    {% if content.field_title|render|trim %}
+      <h4 class="paragraph--hubspot-form-title">{{ content.field_title.0 }}</h4>
+    {% endif %}
+    <div id="{{ content.field_form_id.0 }}">
+  </div>
+</section>
