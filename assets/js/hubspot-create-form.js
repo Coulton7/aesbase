@@ -1031,9 +1031,9 @@ document.addEventListener("DOMContentLoaded", function() {
     } else if(filterLang == 'ar'){
         if(document.querySelector("#contact-form")){
             hbspt.forms.create({
-                region: "na1",
+                region: "eu1",
                 portalId: "2248916",
-                formId: "a014d83c-8942-4076-8c95-bc6c47ff38c4",
+                formId: "a372015f-d674-43ea-8a9c-9ee7173f0191",
                 target: "#contact-form",
                 css: "",
                 cssClass: "hs-visible-form",
@@ -1043,7 +1043,7 @@ document.addEventListener("DOMContentLoaded", function() {
         if(document.querySelector("#modal-form")){
             hbspt.forms.create({
                 portalId: "2248916",
-                formId: "a014d83c-8942-4076-8c95-bc6c47ff38c4",
+                formId: "a372015f-d674-43ea-8a9c-9ee7173f0191",
                 target: "#modal-form",
                 css: "",
                 cssClass:"hs-overlay-form",
@@ -1078,6 +1078,16 @@ document.addEventListener("DOMContentLoaded", function() {
                 portalId: "2248916",
                 formId: "de82606b-106f-4a0f-a086-6162fbcd54ca",
                 target: "#training-form",
+                css:"",
+                submitButtonClass: "btn btn-danger",
+            });
+        }
+        if(document.querySelector("#training-form-ae")){
+            hbspt.forms.create({
+                region: "eu1",
+                portalId: "2248916",
+                formId: "e2227b09-8812-4691-a10c-1a9e9df5ac6a",
+                target: "#training-form-ae",
                 css:"",
                 submitButtonClass: "btn btn-danger",
             });
