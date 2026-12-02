@@ -1,0 +1,27 @@
+.dark-glass .card-header, .dark-glass .card-body, .blue-card .card-header, .blue-card .card-body {
+  border-radius: 0;
+}
+
+.dark-glass .card-footer, .blue-card .card-footer {
+  display: flex;
+}
+
+.dark-glass .card-footer a, .blue-card .card-footer a {
+  display: inline-block;
+  align-self: flex-end;
+  width: 100%;
+}
+
+.dark-glass .card-footer a.full-card, .blue-card .card-footer a.full-card {
+  display: none;
+}
+
+.dark-glass .card-body, .dark-glass .card-header, .dark-glass .card-footer {
+  background-color: rgba(0,0,0,0.8);
+  height: 100%;
+}
+
+.blue-card .card-body, .blue-card .card-header, .blue-card .card-footer {
+  background-color: rgba(0,42,90,0.8);
+  height: 100%;
+}

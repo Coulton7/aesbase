@@ -10,6 +10,9 @@ variants:
   dark-glass:
     title: 'Dark glass'
     description: 'Use when the body needs a dark glass background on body'
+  blue-card:
+    title: "Blue Card"
+    description: "Use when you wish the blue body and other areas card styling"
 slots:
   link:
     title: Link
@@ -36,3 +39,6 @@ props:
 libraryOverrides:
   js:
     js/infinite-scroll.js: {  }
+  css:
+    component:
+      styles/aes-card.css: {}

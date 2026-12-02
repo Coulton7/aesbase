@@ -3598,25 +3598,7 @@ time.icon span {
   height: 100%;
 }
 
-.dark-glass .card-header, .dark-glass .card-body {
-  border-radius: 0;
-}
-
-.dark-glass .card-footer {
-  display: flex;
-}
-
-.dark-glass .card-footer a {
-  display: inline-block;
-  align-self: flex-end;
-  width: 100%;
-}
-
-.dark-glass .card-footer a.full-card {
-  display: none;
-}
-
-.dark-glass-background, .dark-glass .card-body, .dark-glass .card-header, .dark-glass .card-footer {
+.dark-glass-background {
   background-color: rgba(0,0,0,0.8);
   height: 100%;
 }
