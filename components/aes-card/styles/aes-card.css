@@ -22,6 +22,7 @@
 }
 
 .blue-card .card-body, .blue-card .card-header, .blue-card .card-footer {
-  background-color: rgba(0,42,90,0.8);
+  background-color: rgba(0,42,90,1);
+  color: #ffffff;
   height: 100%;
 }
