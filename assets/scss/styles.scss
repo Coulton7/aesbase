@@ -1401,6 +1401,19 @@ blockquote.transparent-50:after {
   overflow: hidden;
 }
 
+.popular-searches-gas-seals {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: linear-gradient(to right, rgba(0, 32, 91, 1) 33%, rgba(0, 32, 91, 0) 100%), url('https://static.aesseal.com/photo/gas_seals/compressor-system.jpg');
+  background-size: cover;
+  background-position: top;
+  padding: 3rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
 .popular-search-bar{
   display: inline-flex;
   width: 100%;
