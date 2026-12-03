@@ -31,12 +31,23 @@ document.addEventListener('DOMContentLoaded', function(){
     var textiles = document.querySelector('img[src="https://static.aesseal.com/graphics/industry/Textile-silver.webp"');
     var water = document.querySelector('img[src="https://static.aesseal.com/graphics/industry/Water-and-Waste-Water.webp"');
 
+    var compatibility = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/Compatibility.svg"');
+    var custom = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/CustomDesign.svg"');
+    var energy = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/EnergySavings.svg"');
+    var fast = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/FastDelivery.svg"');
+    var install = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/InstallationHelp.svg"');
+    var reliability = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/Reliability_MTBF.svg"');
+    var safety = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/SafetyImprovement.svg"');
+    var training = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/TrainingAdvice.svg"');
+    var waterSaving = document.querySelector('img[src="https://static.aesseal.com/graphics/cases/WaterSavings.svg"');
+
+
     if(automotive) {
       indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Automotive.jpg"
     } else if (biofuel) {
       indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Biofuels.jpg"
     } else if (chemical) {
-      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Chemical.jpg"
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Compatability.webp"
     } else if (construction) {
       indImg = "https://static.aesseal.com/photo/wavehead/wideformatmobile/Construction.jpg"
     } else if (food) {
@@ -59,6 +70,24 @@ document.addEventListener('DOMContentLoaded', function(){
       indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Textiles-Industry.webp"
     } else if (water) {
       indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Water-and-Waste-Water.jpg"
+    } else if (compatibility) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Compatability.webp"
+    } else if (custom) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Custom-Design.webp"
+    } else if (energy) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Energy-Savings.webp"
+    } else if (fast) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Fast-Delivery.webp"
+    } else if (install) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Installation-Help.webp"
+    } else if (reliability) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Reliability-MTBF.webp"
+    } else if (safety) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Safety-Improvements.webp"
+    } else if (training) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Training-Advice.webp"
+    } else if (waaterSaving) {
+      indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Water-Savings.webp"
     }
 
   document.querySelector('.block-solutionsenquiry').style.backgroundImage =  "url('" + indImg + "')";
