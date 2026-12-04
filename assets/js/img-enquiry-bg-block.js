@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function(){
       indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Safety-Improvements.webp"
     } else if (training) {
       indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Training-Advice.webp"
-    } else if (waaterSaving) {
+    } else if (waterSaving) {
       indImg = "https://static.aesseal.com/photo/wavehead/wideformatfull/Water-Savings.webp"
     }
 
