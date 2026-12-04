@@ -60,4 +60,12 @@ document.addEventListener("DOMContentLoaded", function() {
             }
         }
     }
+
+    document.querySelector(".form-submit").click(function(){
+        e.preventDefault();
+        var url = document.querySelector("#res-cat").value;
+        setTimeout(function(){
+            window.location.href = url;
+        }, 200)
+  });
 });
