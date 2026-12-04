@@ -19,6 +19,7 @@
 .dark-glass .card-body, .dark-glass .card-header, .dark-glass .card-footer {
   background-color: rgba(0,0,0,0.8);
   height: 100%;
+  color: #ffffff;
 }
 
 .blue-card .card-body, .blue-card .card-header, .blue-card .card-footer {
