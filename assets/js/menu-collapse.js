@@ -1,4 +1,6 @@
 var overlayBtn = document.getElementById('overlay-btn');
+var natNavItems = document.querySelectorAll('.national-main-nav .navbar-nav .nav-item');
+
 function autocollapse() {
     var navbar = document.getElementById('autocollapse');
     navbar.classList.remove('collapsed');
@@ -31,6 +33,28 @@ function autocollapse() {
       }
     }
   }
+
+    function nationalHideLink() {
+        if(!natNavItems[1]) {
+            return;
+        } else {
+            if(window.innerWidth < 1300) {
+                natNavItems[1].style.display = 'none';
+            } else if(window.innerWidth > 1300) {
+                natNavItems[1].style.display = 'block';
+            }
+        }
+
+        if(!natNavItems[4]){
+            return;
+        } else {
+            if(window.innerWidth < 1100){
+                natNavItems[4].style.display = 'none';
+            } else if(window.innerWidth > 1100){
+                natNavItems[4].style.display = 'block';
+            }
+        }
+    }
   
   document.addEventListener("DOMContentLoaded", autocollapse);
   document.addEventListener("DOMContentLoaded", menuItemOverlay);
@@ -42,6 +66,7 @@ function autocollapse() {
         autocollapse();
       }
     }
+    nationalHideLink();
   });
   window.addEventListener('resize', function() {
     if(overlayBtn){
@@ -51,5 +76,6 @@ function autocollapse() {
         menuItemOverlay();
       }
     }
+    nationalHideLink();
   });
   
