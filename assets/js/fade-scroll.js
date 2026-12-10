@@ -2,7 +2,9 @@ document.addEventListener("DOMContentLoaded", function() {
     const textLogo = document.querySelector('.textlogo');
     const navbar = document.querySelector('.bg-transparent .navbar-collapse');
     var navItems = document.querySelectorAll('.navbar-nav .nav-item');
+    var natNavItems = document.querySelectorAll('.national-main-nav .navbar-nav .nav-item');
     var navLinks = document.querySelectorAll('.navbar-nav a.nav-link');
+    var natNavLinks = document.querySelectorAll('.national-main-nav .navbar-nav a.nav-link');
     var overlayLink = document.querySelector('.overlay-btn');
     var scrollNav = document.querySelector('.scroll-nav');
     
@@ -64,6 +66,28 @@ document.addEventListener("DOMContentLoaded", function() {
 
     hideLink();
 
+    function nationalHideLink() {
+        if(!natNavItems[1]) {
+            return;
+        } else {
+            if(window.innerWidth < 1300) {
+                natNavItems[1].style.display = 'none';
+            } else if(window.innerWidth > 1300) {
+                natNavItems[1].style.display = 'block';
+            }
+        }
+
+        if(!natNavItems[4]){
+            return;
+        } else {
+            if(window.innerWidth < 1100){
+                natNavItems[4].style.display = 'none';
+            } else if(window.innerWidth > 1100){
+                natNavItems[4].style.display = 'block';
+            }
+        }
+    }
+
     if(window.innerWidth > 991) {
         textLogo.style.opacity = -1.03;
         navbar.style.backgroundColor = "rgba(255,255,255,0)";
@@ -74,6 +98,7 @@ document.addEventListener("DOMContentLoaded", function() {
         navbar.style.backgroundColor = "rgba(255,255,255,1)";
         scrollNav.classList.add('shadow-back');
         hideLink();
+        nationalHideLink();
     }
 
     window.addEventListener('resize', function(){
@@ -88,5 +113,7 @@ document.addEventListener("DOMContentLoaded", function() {
             scrollNav.classList.add('shadow-back')
         }
         hideLink();
+        nationalHideLink();
+        
     });
 });
