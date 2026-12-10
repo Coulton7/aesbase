@@ -140,7 +140,7 @@ document.addEventListener("DOMContentLoaded", function() {
             container: ".gallery-slider",
             mode: "gallery",
             speed: 800,
-            loop: false,
+            loop: true,
             nav: false,
             controls: false,
             autoplay: true,
