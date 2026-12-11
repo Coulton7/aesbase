@@ -1045,6 +1045,14 @@ blockquote.transparent-50:after {
   background-repeat: no-repeat;
 }
 
+.italy-banner-background, .italia-banner-background {
+  background-image: url(/sites/aesseal.int/files/content-image/location/italy-aesseal-header.webp);
+  background-size: cover;
+  background-color: $primary;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 .poland-banner-background, .polska-banner-background {
   background-image: url(/sites/aesseal.int/files/content-image/location/Poland-aesseal-header.webp);
   background-size: cover;
@@ -1095,6 +1103,15 @@ blockquote.transparent-50:after {
 
 .uruguay-banner-background {
   background-image: url(/sites/aesseal.int/files/content-image/location/Uruguay-aesseal-header.webp);
+  background-size: cover;
+  background-color: $primary;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.taiwn-banner-background, .台湾-banner-background, .saudi-banner-background, .المملكة-العربية-السعودية-banner-background, .brazil-banner-background, .brasil-banner-background, .colombia-banner-background,
+.netherlands-banner-background, .pays-bas-banner-background, .niederlande-banner-background, .nederland-banner-background {
+  background-image: url(/sites/aesseal.int/files/content-image/location/ww_aesseal_header.webp);
   background-size: cover;
   background-color: $primary;
   background-position: center;
