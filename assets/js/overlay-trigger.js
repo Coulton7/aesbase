@@ -7,12 +7,14 @@ document.addEventListener("DOMContentLoaded", function () {
   var t = document.querySelector(".termsOverlay");
   var d = document.querySelector(".documentOverlay");
   var c = document.querySelector(".casesOverlay");
+  var s = document.querySelector(".certOverlay");
   var overlayNavBtn = document.querySelector("#overlay-btn");
   var overlaySearchBtn = document.querySelector("#overlay-search");
   var overlayLegalBtn = document.querySelector("#overlay-legal");
   var overlayTermsBtn = document.getElementById("overlayTerms");
   var overlayDocumentBtn = document.getElementById("overlayDocument");
   var overlayCasesBtn = document.getElementById("overlayCases");
+  var overlayCertBtn = document.getElementById("overlayCert");
   var overlayCloseBtn = document.querySelector(".overlayClose");
   var expandingSearch = document.querySelector("#search-icon");
   var footerOverlayBtn = document.querySelector("#footer-overlay-btn");
@@ -335,25 +337,25 @@ document.addEventListener("DOMContentLoaded", function () {
     
     if(overlayCasesBtn) {
       overlayCasesBtn.addEventListener("click", function casesBtn() {
-          c.style.height = "100%";
-          c.style.bottom = "0";
-          c.style.top = "0";
-          if (y.style.height == "100%") {
-            y.style.height = "1px";
-            y.style.top = "-1px";
-            overlaySearchBtn.classList.remove("change");
-            overlaySearchBtn.classList.add("search-btn");
-          } else if (l.style.height == "100%") {
-            x.style.height = "1px";
-            x.style.bottom = "-1px";
-            overlayNavBtn.classList.remove("change");
-            overlayNavBtn.classList.add("overlay-btn");
-          }
-          html.classList.add("noscroll");
-          body.classList.add("noscroll");
-          dialogOffCanvas.classList.add("noscroll");
-        });
-      };
+        c.style.height = "100%";
+        c.style.bottom = "0";
+        c.style.top = "0";
+        if (y.style.height == "100%") {
+          y.style.height = "1px";
+          y.style.top = "-1px";
+          overlaySearchBtn.classList.remove("change");
+          overlaySearchBtn.classList.add("search-btn");
+        } else if (l.style.height == "100%") {
+          x.style.height = "1px";
+          x.style.bottom = "-1px";
+          overlayNavBtn.classList.remove("change");
+          overlayNavBtn.classList.add("overlay-btn");
+        }
+        html.classList.add("noscroll");
+        body.classList.add("noscroll");
+        dialogOffCanvas.classList.add("noscroll");
+      });  
+    };
 
     if(overlayCloseBtn){
       overlayCloseBtn.addEventListener("click", function closeBtn() {
@@ -365,6 +367,28 @@ document.addEventListener("DOMContentLoaded", function () {
           dialogOffCanvas.classList.remove("noscroll");
         }
       });
+    };
+
+    if(overlayCertBtn) {
+      overlayCertBtn.addEventListener("click", function casesBtn() {
+        s.style.height = "100%";
+        s.style.bottom = "0";
+        s.style.top = "0";
+        if (y.style.height == "100%") {
+          y.style.height = "1px";
+          y.style.top = "-1px";
+          overlaySearchBtn.classList.remove("change");
+          overlaySearchBtn.classList.add("search-btn");
+        } else if (l.style.height == "100%") {
+          x.style.height = "1px";
+          x.style.bottom = "-1px";
+          overlayNavBtn.classList.remove("change");
+          overlayNavBtn.classList.add("overlay-btn");
+        }
+        html.classList.add("noscroll");
+        body.classList.add("noscroll");
+        dialogOffCanvas.classList.add("noscroll");
+      });  
     };
 
     if(overlayLegalBtn){
