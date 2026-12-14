@@ -5074,6 +5074,14 @@ time.icon span {
     margin: 0.25rem 0;
   }
 
+  a[href^="tel"]:link,
+  a[href^="tel"]:visited,
+  a[href^="tel"]:hover {
+    text-decoration: none;
+    pointer-events: none;
+    cursor: default;
+  }
+
   .navbar-expand .navbar-nav .nav-link, .navbar-expand .navbar-nav .nav-link {
     padding: 0.95em 0.95em;
   }
