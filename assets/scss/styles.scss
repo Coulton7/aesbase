@@ -5074,9 +5074,9 @@ time.icon span {
     margin: 0.25rem 0;
   }
 
-  .phone a[href^="tel"]:link,
-  .phone a[href^="tel"]:visited,
-  .phone a[href^="tel"]:hover {
+  .phone[href^="tel"]:link,
+  .phone[href^="tel"]:visited,
+  .phone[href^="tel"]:hover {
     text-decoration: none;
     pointer-events: none;
     cursor: default;
