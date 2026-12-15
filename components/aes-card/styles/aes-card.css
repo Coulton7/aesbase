@@ -4,7 +4,7 @@
 }
 
 .blue-card .card-img-top {
-  border: none;
+  border: none!important;
 }
 
 .dark-glass .card-header, .dark-glass .card-body, .blue-card .card-header, .blue-card .card-body {
