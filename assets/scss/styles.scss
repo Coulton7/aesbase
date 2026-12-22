@@ -2151,9 +2151,13 @@ blockquote {
               0 5px 5px rgba(0, 0, 0, 0.22);
 }
 
-.blend-mode-multiply, #productGroup .carousel-item {
+.blend-mode-multiply {
   mix-blend-mode: multiply;
   transform: translate3d(0, 0, 0);
+}
+
+#productGroup .carousel-item {
+  mix-blend-mode: multiply;
 }
 
 .staff-slider p {
